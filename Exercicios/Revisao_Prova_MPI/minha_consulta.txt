@@ -1,0 +1,17 @@
+int main(int argc, char* argv[]){}
+MPI_Status st;
+MPI_Init(&arg, &argv);
+MPI_Comm_rank(MPI_COMM_WORLD, &id);
+MPI_Comm_size(MPI_COMM_WORLD, &np);
+
+MPI_Recv(&variavel ou vetor/matriz[i], quantidade de elementos, MPI_INT (tipo da variavel), id, tag = 1, MPI_COMM_WORLD);
+MPI_Send(&variavel ou vetor/matriz[i], quantidade de elementos, MPI_INT (tipo da variavel), id, tag = 1, MPI_COMM_WORLD  , &st)
+
+MPI_Bcast(&variavel ou vetor/matriz[i], quantidade de elementos, MPI_INT (tipo da variavel), id, MPI_COMM_WORLD);
+
+MPI_Barrier(MPI_COMM_WORLD);
+MPI_Finalize();
+
+
+MPI_Datatype datatype (MPI_INT)
+MPI_Comm comm;
